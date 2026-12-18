@@ -27,7 +27,7 @@ Writeups coming soon on my portfolio.
 
 ### Games & art
 
-Small games, jam entries and pixel art → [gyrothirteenlabs.itch.io](https://gyrothirteenlabs.itch.io)
+Small games, jam entries and pixel art → [gyrothirteenlabs.itch.io](https://gyrothirteenlabs.itch.io) & [wvtstudios.itch.io](https://wvtstudios.itch.io)
 
 ### Find me
 
