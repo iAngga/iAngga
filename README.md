@@ -1,34 +1,25 @@
-## Hi, I'm Angga — gawwsu
+# Angga Aditia Kurnia
 
-IT support technician from Bandung, Indonesia, working my way into **DevOps / Linux sysadmin**.
-I self-host things, break them, fix them, and write down how. On the side I make small games and pixel art.
+IT support technician in Bandung, Indonesia. I maintain 8 school computer labs, including the network, software deployment, and exam setup. I'm moving toward DevOps and Linux system administration.
 
-- 🔧 Now: running 8 school computer labs solo
-- 📚 Learning: CI/CD with GitHub Actions, monitoring, Ansible
-- 🎮 Side quest: gamedev + pixel art
+Currently learning GitHub Actions, Ansible, and monitoring.
 
-### Tools
+## Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,arch,docker,cloudflare,bash,git,unity,lua&theme=dark" alt="Linux, Arch, Docker, Cloudflare, Bash, Git, Unity, Lua" />
-</p>
+- **Systems:** Linux (Arch), Docker, Bash, Batch
+- **Networking:** MikroTik, Cloudflare Tunnel
+- **Other:** Git, Unity, Lua, ESP32
 
-### Things I've built & run
+## Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| Game server stack | Minecraft, Terraria (TShock) and other game servers in containers, exposed to friends without port forwarding | Docker, playit.gg |
-| Self-hosting via tunnel | Personal services online with no open ports | Cloudflare Tunnel, Docker |
-| School web hosting | Deploying and troubleshooting student & teacher web projects on the school server | Linux |
-| Computer lab automation | Scripted setup and exam-browser rollout across 8 labs | Batch, NetSupport School, MikroTik |
-| IoT usage tracker | Tracks electricity and water usage with sensors and a multi-container backend | ESP32, Docker |
+- **Computer lab automation:** Batch scripts for software setup and exam browser rollout across 8 labs, deployed through NetSupport School.
+- **School web hosting:** Deployment and troubleshooting of student and teacher web projects on the school's Linux server.
+- **Self-hosted services:** Personal services running in Docker behind Cloudflare Tunnel, with no open ports.
+- **Game servers:** Minecraft and Terraria (TShock) servers in Docker, accessible through playit.gg.
+- **IoT usage tracker:** Electricity and water monitoring with ESP32 sensors and a multi-container Docker backend.
 
-Writeups coming soon on my portfolio.
+I also make small games and pixel art, published as [GyroThirteen Labs](https://gyrothirteenlabs.itch.io) and [WVT Studios](https://wvtstudios.itch.io).
 
-### Games & art
+## Contact
 
-Small games, jam entries and pixel art → [gyrothirteenlabs.itch.io](https://gyrothirteenlabs.itch.io) & [wvtstudios.itch.io](https://wvtstudios.itch.io)
-
-### Find me
-
-[Portfolio](https://gawwsu.my.id) · [itch.io](https://gyrothirteenlabs.itch.io) · [Mastodon](https://mastodon.social/@gawwsu)
+[gawwsu.my.id](https://gawwsu.my.id) · [anggaaditiakurnia@gmail.com](mailto:anggaaditiakurnia@gmail.com)
